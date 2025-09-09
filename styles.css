@@ -1,0 +1,5 @@
+
+body { -webkit-tap-highlight-color: transparent; }
+.stat-box { background:#fff; border-radius:.5rem; padding:.5rem; }
+.stat-label { font-size:.8rem; color:#666; }
+.stat-value { font-size:1.2rem; font-weight:700; }
